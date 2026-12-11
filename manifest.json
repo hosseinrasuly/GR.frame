@@ -1,0 +1,14 @@
+{
+  "name": "GRFrame — GoldenRakham Frame",
+  "short_name": "GRFrame",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151411",
+  "theme_color": "#151411",
+  "icons": [
+    { "src": "icons/frame-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/frame-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "favicon.svg?v=press", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
